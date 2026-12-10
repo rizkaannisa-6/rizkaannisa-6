@@ -54,9 +54,13 @@ I'm an Informatics Engineering student who loves exploring technology, learning 
 
 ## 📊 GitHub Statistics
 
-<div align="center"
+<div align="center">
+
 ![](https://streak-stats.demolab.com/?user=rizkaannisa-6&theme=radical&hide_border=false)
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=rizkaannisa-6&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=rizkaannisa-6&theme=radical&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
 </div>
 
 <!-- ================= CONTRIBUTION SNAKE ================= -->
@@ -73,12 +77,4 @@ I'm an Informatics Engineering student who loves exploring technology, learning 
 
 <img src="https://raw.githubusercontent.com/rizkaannisa-6/rizkaannisa-6/output/snake.svg" alt="Contribution Snake Animation" width="100%" />
 
-</div>
-
-<!-- ================= FOOTER ================= -->
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFC8DD,50:CDB4DB,100:A2D2FF&height=120&section=footer" width="100%" />
-
-**Thanks for visiting my profile!** 🌷
 </div>
