@@ -1,6 +1,5 @@
 <!-- ================= HEADER ================= -->
 <div align="center">
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFC8DD,50:CDB4DB,100:A2D2FF&height=200&section=header&text=Rizka%20Afiah%20Annisa&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Informatics%20Engineering%20Student&descAlignY=58&descSize=16&animation=fadeIn" />
 
 <br>
@@ -10,8 +9,6 @@
 <br>
 
 <img src="https://komarev.com/ghpvc/?username=rizkaannisa-6&label=Profile%20Visitors&color=E6A4B4&style=for-the-badge" />
-
-
 </div>
 
 ---
@@ -21,7 +18,6 @@
 ## 🌷 About Me
 
 Hi there! I'm **Rizka Afiah Annisa** 👋
-
 I'm an Informatics Engineering student who loves exploring technology, learning programming, and creating digital experiences.
 
 - 🎓 Informatics Engineering Student
@@ -59,10 +55,8 @@ I'm an Informatics Engineering student who loves exploring technology, learning 
 ## 📊 GitHub Statistics
 
 <div align="center"
-
 ![](https://streak-stats.demolab.com/?user=rizkaannisa-6&theme=radical&hide_border=false)
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=rizkaannisa-6&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
 </div>
 
 <!-- ================= CONTRIBUTION SNAKE ================= -->
@@ -77,21 +71,14 @@ I'm an Informatics Engineering student who loves exploring technology, learning 
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/rizkaannisa-6/rizkaannisa-6/pacman-output/pacman-contribution-graph.svg?game=pacman">
 </picture>
 
-###
-
-<img data-importer="snake" src="https://raw.githubusercontent.com/rizkaannisa-6/rizkaannisa-6/snake-output/snake.svg" alt="Snake animation" />
-
-###
+<img src="https://raw.githubusercontent.com/rizkaannisa-6/rizkaannisa-6/output/snake.svg" alt="Contribution Snake Animation" width="100%" />
 
 </div>
-
 
 <!-- ================= FOOTER ================= -->
 
 <div align="center">
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFC8DD,50:CDB4DB,100:A2D2FF&height=120&section=footer" width="100%" />
 
 **Thanks for visiting my profile!** 🌷
-
 </div>
