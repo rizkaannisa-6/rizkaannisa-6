@@ -80,12 +80,6 @@ I'm an Informatics Engineering student who loves exploring technology, learning 
 <a href="https://laravel.com/"><img src="https://skillicons.dev/icons?i=laravel" width="45" /></a>
 </p>
 
-### 🗄️ Database
-
-<p align="center">
-<a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" width="45" /></a>
-<a href="https://www.sqlite.org/"><img src="https://skillicons.dev/icons?i=sqlite" width="45" /></a>
-</p>
 
 ### 🎨 Design & Creative Tools
 
